@@ -66,6 +66,12 @@
       "name": "Halloween ",
       "active": true,
       "sortOrder": 110
+    },
+    {
+      "id": "navidad",
+      "name": "Navidad ",
+      "active": true,
+      "sortOrder": 120
     }
   ],
   "products": [
@@ -1480,6 +1486,42 @@
       "featured": false,
       "active": true,
       "sortOrder": 730
+    },
+    {
+      "id": "75",
+      "name": "Peluches de galleta de jengibre navidad",
+      "description": "Gengi y Cloe están preparados para mucho amor y diversión en familia y muchas sorpresas ",
+      "price": 10.99,
+      "images": [
+        "https://i.imgur.com/k3OkrR2.jpeg"
+      ],
+      "categoryId": "navidad",
+      "tags": [
+        "nuevo"
+      ],
+      "aiHint": "",
+      "availability": "available",
+      "featured": false,
+      "active": true,
+      "sortOrder": 740
+    },
+    {
+      "id": "76",
+      "name": "Calendario de adviento ",
+      "description": "Este calendario de navidad contiene 24 sorpresas de navidad para que cada día habrás un cajón y te llenes de ilusión ",
+      "price": 12.99,
+      "images": [
+        "https://i.imgur.com/3pKUTqh.jpeg"
+      ],
+      "categoryId": "navidad",
+      "tags": [
+        "nuevo"
+      ],
+      "aiHint": "",
+      "availability": "available",
+      "featured": false,
+      "active": true,
+      "sortOrder": 750
     }
   ]
 }
