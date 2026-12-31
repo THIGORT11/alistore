@@ -1510,6 +1510,42 @@
       "featured": false,
       "active": true,
       "sortOrder": 750
+    },
+    {
+      "id": "77",
+      "name": "Caja sorpresa de Disney ",
+      "description": "Esta caja sorpresa está llena de sorpresas Disney y es perfecta para regalar",
+      "price": 18.99,
+      "images": [
+        "https://i.imgur.com/ZdhQBur.jpeg"
+      ],
+      "categoryId": "bolsas-sorpresa",
+      "tags": [
+        "nuevo"
+      ],
+      "aiHint": "",
+      "availability": "available",
+      "featured": false,
+      "active": true,
+      "sortOrder": 760
+    },
+    {
+      "id": "78",
+      "name": "Caja sorpresa de Hello Kitty ",
+      "description": "Esta caja contiene productos de Hello Kitty y sus amigos y también es perfecta para regalar ",
+      "price": 18.99,
+      "images": [
+        "https://i.imgur.com/boy5SJc.jpeg"
+      ],
+      "categoryId": "bolsas-sorpresa",
+      "tags": [
+        "nuevo"
+      ],
+      "aiHint": "",
+      "availability": "available",
+      "featured": false,
+      "active": true,
+      "sortOrder": 770
     }
   ]
 }
